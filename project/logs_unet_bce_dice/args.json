@@ -1,0 +1,1 @@
+{"model": "unet", "loss": "bce_dice", "batch_size": 1, "epochs": 100, "lr": 0.0001, "device": "cuda:0", "workers": 0, "vis_images": 200, "vis_freq": 10, "weights": "./weights_bce_dice", "logs": "./logs_unet_bce_dice", "images": "./data/kaggle_3m", "image_size": 256, "aug_scale": 0, "aug_angle": 0}

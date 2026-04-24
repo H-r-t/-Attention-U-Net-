@@ -1,0 +1,5 @@
+BATCH_SIZE = 16
+LR = 1e-4
+EPOCHS = 100
+MODEL = "attention_unet"
+IMAGE_SIZE = 256
